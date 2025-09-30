@@ -1,0 +1,126 @@
+/* Card-like styling for the form itself */
+.signup-form-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 500px; /* Wider for better dropdown display */
+  width: 100%;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.signup-title {
+  width: 100%;
+  text-align: center;
+  font-family: Montserrat, sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #333;
+  margin: 0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px; /* Spacing between label and input */
+}
+
+/* General button styling for the form */
+.signup-form-card button {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.signup-form-card button:hover {
+  background-color: #0056b3;
+}
+
+.password-checkbox-container {
+  width: 100%;
+}
+
+.password-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333;
+}
+
+.password-checkbox-container input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ccc;
+  border-radius: 3px;
+  background-color: #fff;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.password-checkbox-container input[type="checkbox"]:checked {
+  background-color: #007bff;
+  border-color: #007bff;
+  outline: none;
+}
+
+.password-checkbox-container input[type="checkbox"]:checked::after {
+  content: "✔";
+  font-size: 14px;
+  color: white;
+}
+
+.password-checkbox-container input[type="checkbox"]:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
+.error-message,
+.success-message {
+  margin-top: 10px;
+  text-align: center;
+  width: 100%;
+}
+
+.error-message {
+  color: red;
+}
+
+.success-message {
+  color: green;
+}
+
+.back-link {
+  color: #007bff;
+  text-decoration: none;
+  align-self: center;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .signup-form-card {
+    margin-top: 400px;
+  }
+}

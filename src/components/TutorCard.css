@@ -1,0 +1,38 @@
+/* TutorCard.css */
+.tutor-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.tutor-card .tutor-username {
+  color: #002ea3; /* Brand color for the tutor's name */
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.tutor-card .tutor-info p {
+  margin: 5px 0;
+}
+
+.tutor-card .chat-button {
+  background-color: #002ea3; /* Brand color for the button */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.tutor-card .chat-button:hover {
+  background-color: #0056b3;
+}

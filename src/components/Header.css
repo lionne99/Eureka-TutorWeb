@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 80px 20px 0 20px;
+  box-sizing: border-box;
+}
+
+.header-container h1 {
+  font-family: Merriweather, sans-serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  max-width: 900px; /* Limit the width of the text for readability */
+}
+
+.header-container p {
+  font-family: Open Sans, sans-serif;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: normal;
+  text-align: center;
+  max-width: 700px; /* Limit the width of the text for readability */
+}
+
+.header-button {
+  background-color: #002ea3;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 5px;
+  margin: 0;
+  margin-bottom: 10%;
+  transition: background-color 0.5s ease-in-out;
+  display: inline-block;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: normal;
+  text-decoration: none;
+  border: none;
+  appearance: none;
+}
+
+.header-button:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .header-container h1 {
+    font-size: 2.5rem;
+  }
+  .header-container p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .header-container h1 {
+    font-size: 3.5rem;
+  }
+  .header-container p {
+    font-size: 1.25rem;
+  }
+}

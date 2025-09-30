@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  flex: 1;
+
+  background-color: #F0F8FF;
+  border-radius: 8px;
+
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.1);
+
+  transition:
+    transform 0.3s ease-in-out,
+    box-shadow 0.3s ease-in-out;
+}
+
+.feature-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.inner-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.inner-card svg {
+  color: #002ea3;
+}
+
+.inner-card h3 {
+  font-size: 18pt;
+  font-family: Merriweather, sans-serif;
+  color: #002ea3;
+}
+
+.inner-card p {
+  font-size: 13.5pt;
+  font-family: Open Sans, sans-serif;
+  color: rgb(77, 77, 77)
+}

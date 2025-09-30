@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* This centers the content horizontally */
+    justify-content: center;
+    font-family: Merriweather, sans-serif;
+    font-weight: normal;
+    background-color: #002ea3;
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-top {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center; /* Center all items inside this container */
+    align-items: center;
+    gap: 100px; /* Adjust this gap as needed to space the content */
+}
+
+footer h4 {
+    color: white;
+    font-size: 1rem;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.contact-and-location-group {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+footer #at-symbol {
+    font-size: clamp(3rem, 10vw, 6rem);
+    color: white;
+    font-family: Merriweather, sans-serif;
+    line-height: 1;
+}
+
+footer h3 {
+    margin: 0;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    color: white;
+    font-family: Merriweather, sans-serif;
+}
+
+footer a {
+    margin-top: 5px;
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-family: Merriweather, sans-serif;
+    transition: color 0.3s ease-in-out;
+}
+
+footer a:hover {
+    color: #a8a3a3;
+}
+
+/* Media Query for Mobile and Small Screens */
+@media (max-width: 768px) {
+    footer {
+        padding: 20px 10px;
+    }
+
+    footer h4 {
+        margin-top: 20px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contact-and-location-group {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    footer #at-symbol {
+        margin-bottom: 20px;
+    }
+
+    footer h3 {
+        margin-top: 0;
+    }
+}
